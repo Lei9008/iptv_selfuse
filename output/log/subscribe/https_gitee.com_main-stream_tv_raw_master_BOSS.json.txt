@@ -23,24 +23,24 @@ CCTV5+,http://j.s.bkpcp.top/jj/cctv5p
 
 
 
-CCTV1综合,http://1.70.69.140:3000/cctv1/playlist.m3u8
-CCTV2财经,http://1.70.69.140:3000/cctv2/playlist.m3u8
-CCTV3综艺,http://1.70.69.140:3000/cctv3/playlist.m3u8
-CCTV4中文国际,http://1.70.69.140:3000/cctv4/playlist.m3u8
-CCTV5体育,http://1.70.69.140:3000/cctv5/playlist.m3u8
-CCTV6电影,http://1.70.69.140:3000/cctv6/playlist.m3u8
-CCTV7军农,http://1.70.69.140:3000/cctv7/playlist.m3u8
-CCTV8电视剧,http://1.70.69.140:3000/cctv8/playlist.m3u8
-CCTV9纪录,http://1.70.69.140:3000/cctv9/playlist.m3u8
-CCTV10科教,http://1.70.69.140:3000/cctv10/playlist.m3u8
-CCTV11戏曲,http://1.70.69.140:3000/cctv11/playlist.m3u8
-CCTV12,http://1.70.69.140:3000/cctv12/playlist.m3u8
-CCTV13新闻,http://1.70.69.140:3000/cctv13/playlist.m3u8
-CCTV14少儿,http://1.70.69.140:3000/cctv14/playlist.m3u8
-CCTV15音乐,http://1.70.69.140:3000/cctv15/playlist.m3u8
-CCTV16,http://1.70.69.140:3000/cctv16/playlist.m3u8
-CCTV17,http://1.70.69.140:3000/cctv17/playlist.m3u8
-CCTV5+,http://1.70.69.140:3000/cctv5p/playlist.m3u8
+CCTV1综合,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv1hd
+CCTV2财经,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv2hd
+CCTV3综艺,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv3hd
+CCTV4中文国际,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4hd
+CCTV5体育,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv5hd
+CCTV6电影,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv6hd
+CCTV7军农,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv7hd
+CCTV8电视剧,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv8hd
+CCTV9纪录,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv9hd
+CCTV10科教,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv10hd
+CCTV11戏曲,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv11hd
+CCTV12,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv12hd
+CCTV13新闻,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv13hd
+CCTV14少儿,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv14hd
+CCTV15音乐,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv15hd
+CCTV16,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv16hd
+CCTV17,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv17hd
+CCTV5+,http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv5p
 
 
 CCTV1综合,http://cdn6.bkpcp.top/tl/tuiliu.php?id=cctv1
@@ -347,8 +347,8 @@ CCTV17,http://rrs01.hw.gmcc.net:8088/PLTV/81/224/3221226660/1.m3u8
 
 电信
 
-汕头1电信,http://183.10.180.100:202/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&down=1
-汕头1电信,http://183.10.180.94:202/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&down=1
+汕头1电信,http://45.192.97.170:8880/play/1780.m3u8
+汕头1电信,http://45.192.97.170:8880/play/1781.m3u8
 汕头2电信,http://183.10.180.97:202/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&down=1
 汕头2电信,http://183.10.180.98:202/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&down=1
 汕头3电信,http://14.216.158.211:8188/rtp/239.253.43.45:5146
